@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Combined Forms</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #eef3f9;
+      padding: 30px;
+    }
+    h2 {
+      text-align: center;
+      color: #333;
+    }
+    .form-container {
+      background-color: #fff;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      margin: 20px auto;
+      padding: 20px;
+      width: 600px;
+    }
+    table {
+      width: 100%;
+    }
+    td {
+      padding: 8px;
+    }
+    input[type="text"], input[type="password"], select, textarea {
+      width: 100%;
+      padding: 6px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    .btn {
+      text-align: center;
+      padding-top: 10px;
+    }
+    input[type="submit"], input[type="reset"] {
+      background-color: #0078d7;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      margin: 5px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    input[type="submit"]:hover, input[type="reset"]:hover {
+      background-color: #005ea6;
+    }
+    hr {
+      margin: 40px 0;
+      border: 0;
+      height: 2px;
+      background-color: #ddd;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Visitors and Registration Forms</h2>
+
+  <!-- Visitor Information Form -->
+  <div class="form-container" id="visitor-form">
+    <h3>Visitor Information</h3>
+    <form>
+      <table>
+        <tr>
+          <td>Email:</td>
+          <td><input type="text" name="email" required></td>
+        </tr>
+        <tr>
+          <td>Interests:</td>
+          <td>
+            <input type="checkbox" name="interest" value="research"> Research
+            <input type="checkbox" name="interest" value="purchase"> Purchase
+          </td>
+        </tr>
+        <tr>
+          <td>Occupation:</td>
+          <td>
+            <select>
+              <option selected>Select one</option>
+              <option>Student</option>
+              <option>Teacher</option>
+              <option>Engineer</option>
+              <option>Other</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>Send Junk Emails?</td>
+          <td>
+            <input type="radio" name="junk" value="yes"> Absolutely
+            <input type="radio" name="junk" value="no"> No way man
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2" class="btn">
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+          </td>
+        </tr>
+      </table>
+    </form>
+  </div>
+
+  <hr>
+
+  <!-- Registration Form -->
+  <div class="form-container" id="registration-form">
+    <h3>Online Registration</h3>
+    <form>
+      <table>
+        <tr>
+          <td>Username:</td>
+          <td><input type="text" required></td>
+        </tr>
+        <tr>
+          <td>Password:</td>
+          <td><input type="password" required></td>
+        </tr>
+        <tr>
+          <td>Confirm Password:</td>
+          <td><input type="password" required></td>
+        </tr>
+        <tr>
+          <td>Name:</td>
+          <td><input type="text" required></td>
+        </tr>
+        <tr>
+          <td>Gender:</td>
+          <td>
+            <input type="radio" name="gender" value="male"> Male
+            <input type="radio" name="gender" value="female"> Female
+          </td>
+        </tr>
+        <tr>
+          <td>Address:</td>
+          <td><textarea rows="4"></textarea></td>
+        </tr>
+        <tr>
+          <td>Profession:</td>
+          <td>
+            <select>
+              <option selected>Select Profession</option>
+              <option>Student</option>
+              <option>Engineer</option>
+              <option>Doctor</option>
+              <option>Teacher</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2" class="btn">
+            <input type="submit" value="Register">
+            <input type="reset" value="Clear">
+          </td>
+        </tr>
+      </table>
+    </form>
+  </div>
+
+</body>
+</html>

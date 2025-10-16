@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Forms with HTML5 Attributes</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f4f8;
+      padding: 30px;
+    }
+    h2 {
+      text-align: center;
+      color: #333;
+    }
+    .form-container {
+      background-color: #fff;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      margin: 20px auto;
+      padding: 20px;
+      width: 600px;
+    }
+    table {
+      width: 100%;
+    }
+    td {
+      padding: 8px;
+    }
+    input[type="text"], input[type="password"], input[type="email"], textarea, select {
+      width: 100%;
+      padding: 6px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    textarea {
+      resize: none;
+    }
+    .btn {
+      text-align: center;
+      padding-top: 10px;
+    }
+    input[type="submit"], input[type="reset"] {
+      background-color: #0078d7;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      margin: 5px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    input[type="submit"]:hover, input[type="reset"]:hover {
+      background-color: #005ea6;
+    }
+    hr {
+      margin: 40px 0;
+      border: 0;
+      height: 2px;
+      background-color: #ddd;
+    }
+  </style>
+</head>
+<body>
+
+<h2>Visitor and Registration Forms with HTML5 Attributes</h2>
+
+<!-- Visitor Information Form -->
+<div class="form-container" id="visitor-form">
+  <h3>Visitor Information</h3>
+  <form>
+    <table>
+      <tr>
+        <td>Email:</td>
+        <td><input type="email" name="email" placeholder="Enter your email" required></td>
+      </tr>
+      <tr>
+        <td>Interests:</td>
+        <td>
+          <input type="checkbox" name="interest" value="research"> Research
+          <input type="checkbox" name="interest" value="purchase"> Purchase
+        </td>
+      </tr>
+      <tr>
+        <td>Occupation:</td>
+        <td>
+          <select name="occupation" required>
+            <option selected disabled>Select one</option>
+            <option>Student</option>
+            <option>Teacher</option>
+            <option>Engineer</option>
+            <option>Other</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td>Send Junk Emails?</td>
+        <td>
+          <input type="radio" name="junk" value="yes" required> Absolutely
+          <input type="radio" name="junk" value="no"> No way man
+        </td>
+      </tr>
+      <tr>
+        <td colspan="2" class="btn">
+          <input type="submit" value="Submit">
+          <input type="reset" value="Reset">
+        </td>
+      </tr>
+    </table>
+  </form>
+</div>
+
+<hr>
+
+<!-- Registration Form -->
+<div class="form-container" id="registration-form">
+  <h3>Online Registration</h3>
+  <form>
+    <table>
+      <tr>
+        <td>Username:</td>
+        <td><input type="text" name="username" placeholder="Enter username" required></td>
+      </tr>
+      <tr>
+        <td>Password:</td>
+        <td><input type="password" name="password" placeholder="Enter password" required></td>
+      </tr>
+      <tr>
+        <td>Confirm Password:</td>
+        <td><input type="password" name="confirm_password" placeholder="Confirm password" required></td>
+      </tr>
+      <tr>
+        <td>Name:</td>
+        <td><input type="text" name="name" placeholder="Enter your full name" required></td>
+      </tr>
+      <tr>
+        <td>Gender:</td>
+        <td>
+          <input type="radio" name="gender" value="male" required> Male
+          <input type="radio" name="gender" value="female"> Female
+        </td>
+      </tr>
+      <tr>
+        <td>Address:</td>
+        <td><textarea name="address" placeholder="Enter your address" rows="4" required></textarea></td>
+      </tr>
+      <tr>
+        <td>Profession:</td>
+        <td>
+          <select name="profession" required>
+            <option selected disabled>Select Profession</option>
+            <option>Student</option>
+            <option>Engineer</option>
+            <option>Doctor</option>
+            <option>Teacher</option>
+            <option>Other</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td>Languages Known:</td>
+        <td>
+          <select name="languages" multiple>
+            <option>English</option>
+            <option>Spanish</option>
+            <option>French</option>
+            <option>Hindi</option>
+            <option>Chinese</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="2" class="btn">
+          <input type="submit" value="Register">
+          <input type="reset" value="Clear">
+        </td>
+      </tr>
+    </table>
+  </form>
+</div>
+
+</body>
+</html>

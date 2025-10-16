@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Top and Bottom Links</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9fafc;
+      padding: 40px;
+      line-height: 1.6;
+    }
+    a {
+      color: #1e90ff;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    #bottom {
+      margin-top: 800px; /* Creates scrollable space */
+    }
+  </style>
+</head>
+<body>
+
+  <h2 id="top">Top of the Page</h2>
+  <p><a href="#bottom">Go to Bottom</a></p>
+
+  <p>
+    Scroll down or click the link above to reach the bottom of the page.
+    <br><br>
+    (Some filler text for scrolling)
+  </p>
+
+  <div id="bottom">
+    <h2>Bottom of the Page</h2>
+    <p><a href="#top">Go to Top</a></p>
+  </div>
+
+</body>
+</html>

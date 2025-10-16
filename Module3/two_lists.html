@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Ordered & Unordered Lists</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <style>
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+      margin: 0;
+      background: #f4f7fb;
+      color: #222;
+      padding: 2rem;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 6px 18px rgba(20,40,60,0.06);
+    }
+    header h1 { margin: 0 0 0.25rem 0; }
+    .lists {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.25rem;
+      margin-top: 1rem;
+    }
+    section {
+      padding: 1rem;
+      border-radius: 6px;
+      background: #fbfdff;
+      border: 1px solid #eef3fb;
+    }
+    section h2 { margin-top: 0; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>My Lists</h1>
+      <p>One ordered list and one unordered list shown side by side (semantic structure).</p>
+    </header>
+
+    <main class="lists">
+      <!-- Ordered list example: steps to prepare tea -->
+      <section aria-labelledby="ordered-heading">
+        <h2 id="ordered-heading">How to Make Tea (Ordered)</h2>
+        <ol>
+          <li>Boil water</li>
+          <li>Add tea leaves or tea bag</li>
+          <li>Steep for 2–3 minutes</li>
+          <li>Add milk and sugar (optional)</li>
+          <li>Strain and serve</li>
+        </ol>
+      </section>
+
+      <!-- Unordered list example: favorite hobbies -->
+      <section aria-labelledby="unordered-heading">
+        <h2 id="unordered-heading">My Hobbies (Unordered)</h2>
+        <ul>
+          <li>Reading novels</li>
+          <li>Playing guitar</li>
+          <li>Coding small projects</li>
+          <li>Photography</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer style="margin-top:1rem; font-size:0.9rem; color:#555;">
+      These lists use semantic tags: <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;header&gt;</code>.
+    </footer>
+  </div>
+</body>
+</html>

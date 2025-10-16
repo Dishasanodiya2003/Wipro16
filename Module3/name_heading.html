@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Name with Different Heading Sizes</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <style>
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      background: #f7f9fc;
+    }
+    main {
+      background: #fff;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 6px 24px rgba(20,40,60,0.08);
+      text-align: center;
+    }
+    /* small spacing to keep headings from touching */
+    h1,h2,h3,h4,h5,h6 {
+      margin: 0.25rem 0;
+    }
+    .letter {
+      display: block;       /* each letter on its own line */
+      letter-spacing: 0.05em;
+    }
+    /* If you want to ensure visual balance when name is longer than 6 letters,
+       you can tweak font-size per heading or rely on default sizes. */
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Name Display — Different Heading Sizes</h1>
+      <p>Every letter of the name below uses a different heading level.</p>
+    </header>
+
+    <!-- Replace the letters below with your name, one letter per heading -->
+    <section aria-label="Name with different heading sizes">
+      <h1 class="letter">D</h1>
+      <h2 class="letter">I</h2>
+      <h3 class="letter">S</h3>
+      <h4 class="letter">H</h4>
+      <h5 class="letter">A</h5>
+      <h6 class="letter"> </h6> <!-- if you have 6th letter -->
+      <!-- For names longer than 6 letters, you can repeat sizes or use <p> with inline-styles -->
+      <!-- Example: continuing the pattern -->
+      <h1 class="letter">S</h1>
+      <h2 class="letter">A</h2>
+      <h3 class="letter">N</h3>
+      <h4 class="letter">O</h4>
+      <h5 class="letter">D</h5>
+      <h6 class="letter">I</h6>
+    </section>
+
+    <footer style="margin-top:1rem; font-size:0.9rem; color:#555;">
+      Tip: edit the letters in the <code>section</code> to match your name.
+    </footer>
+  </main>
+</body>
+</html>
